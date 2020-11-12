@@ -1,1 +1,6 @@
-Welcome to the hometech wiki!
+Index of Home Technology
+
+VecciNAS
+
+Sonos
+
