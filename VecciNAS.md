@@ -9,5 +9,5 @@ Synology Services
 
 Other Services
 
-Plex
+[Plex](/Plex)
 Time Machine
