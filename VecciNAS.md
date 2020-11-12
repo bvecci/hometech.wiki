@@ -9,6 +9,7 @@ Synology Services
 
 Other Services
 
-[Plex](/bvecci/hometech/wiki/Plex)
-
-Time Machine
+* [Plex](/bvecci/hometech/wiki/Plex)
+* Time Machine
+* Transmission
+* Pi-Hole
