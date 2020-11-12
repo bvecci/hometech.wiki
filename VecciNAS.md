@@ -9,5 +9,6 @@ Synology Services
 
 Other Services
 
-[Plex](/Plex)
+[Plex](/bvecci/hometech/wiki/Plex)
+
 Time Machine
